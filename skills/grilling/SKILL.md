@@ -38,4 +38,4 @@ When the user picks "Executive" (core Never Assume says when to recommend it), y
    - The review's high and medium findings you rejected, each with the reason; the hard constraints kept; the comprehension debt (core Delivery rule).
 
    Nothing is recorded as a ruling until the user approves. They approve, amend, or ask to dig into a point.
-5. **Scenario check after the yes.** Picking Executive opts the user into this. Give 3 to 5 concrete scenarios (real-shaped data, anonymised) and ask the user to predict each outcome, one per prompt. Where their prediction differs from the ruling, amend it and put the amendment back as one "needs your yes" line before recording. Skip this step when no ruling has data-shaped behaviour to predict.
+5. **Scenario check after the yes.** Picking Executive opts the user into this. Give 3 concrete scenarios (real-shaped data, anonymised) and ask the user to predict each outcome, one per prompt. Where their prediction differs from the ruling, amend it and put the amendment back as one "needs your yes" line before recording. Skip this step when no ruling has data-shaped behaviour to predict.
